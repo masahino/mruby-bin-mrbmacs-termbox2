@@ -4,7 +4,7 @@ Terminal frontend for mrbmacs using
 [Scintilla](https://www.scintilla.org/) and
 [termbox2](https://github.com/termbox/termbox2).
 
-![mrbmacs-termbox2](docs/screenshot.png "mrbmacs-termbox2")
+![mrbmacs-termbox2](docs/images/mrbmacs-termbox2.png "mrbmacs-termbox2")
 
 ## Requirements
 
